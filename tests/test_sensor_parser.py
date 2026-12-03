@@ -1,4 +1,5 @@
 import pytest
+
 from src.sensor_parser import is_voltage_valid
 
 
